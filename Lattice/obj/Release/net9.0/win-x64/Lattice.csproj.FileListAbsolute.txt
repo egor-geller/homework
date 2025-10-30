@@ -1,0 +1,11 @@
+C:\Users\egor\Desktop\DEV\my\Lattice\obj\Release\net9.0\win-x64\Lattice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\egor\Desktop\DEV\my\Lattice\obj\Release\net9.0\win-x64\Lattice.AssemblyInfoInputs.cache
+C:\Users\egor\Desktop\DEV\my\Lattice\obj\Release\net9.0\win-x64\Lattice.AssemblyInfo.cs
+C:\Users\egor\Desktop\DEV\my\Lattice\obj\Release\net9.0\win-x64\Lattice.csproj.CoreCompileInputs.cache
+C:\Users\egor\Desktop\DEV\my\Lattice\bin\Release\net9.0\win-x64\Lattice.deps.json
+C:\Users\egor\Desktop\DEV\my\Lattice\bin\Release\net9.0\win-x64\Lattice.dll
+C:\Users\egor\Desktop\DEV\my\Lattice\bin\Release\net9.0\win-x64\Lattice.pdb
+C:\Users\egor\Desktop\DEV\my\Lattice\obj\Release\net9.0\win-x64\Lattice.dll
+C:\Users\egor\Desktop\DEV\my\Lattice\obj\Release\net9.0\win-x64\refint\Lattice.dll
+C:\Users\egor\Desktop\DEV\my\Lattice\obj\Release\net9.0\win-x64\Lattice.pdb
+C:\Users\egor\Desktop\DEV\my\Lattice\obj\Release\net9.0\win-x64\ref\Lattice.dll
